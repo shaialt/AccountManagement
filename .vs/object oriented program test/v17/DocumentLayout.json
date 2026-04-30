@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|c:\\users\\user\\desktop\\c#\\accountmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|c:\\users\\user\\desktop\\c#\\accountmanagement\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|solutionrelative:bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|c:\\users\\user\\desktop\\c#\\accountmanagement\\checkingaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|solutionrelative:checkingaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|c:\\users\\user\\desktop\\c#\\accountmanagement\\bankbranch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|solutionrelative:bankbranch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|c:\\users\\user\\desktop\\c#\\accountmanagement\\ibankbranch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|solutionrelative:ibankbranch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|c:\\users\\user\\desktop\\c#\\accountmanagement\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92EE38B4-A36D-45C1-BAD2-CD816C7A384A}|object oriented program test.csproj|solutionrelative:customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T15:16:14.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\Customer.cs",
+              "RelativeDocumentMoniker": "Customer.cs",
+              "ToolTip": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\Customer.cs",
+              "RelativeToolTip": "Customer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAywC4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T18:58:37.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\BankAccount.cs",
+              "RelativeDocumentMoniker": "BankAccount.cs",
+              "ToolTip": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\BankAccount.cs",
+              "RelativeToolTip": "BankAccount.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwDkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T19:01:28.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CheckingAccount.cs",
+              "DocumentMoniker": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\CheckingAccount.cs",
+              "RelativeDocumentMoniker": "CheckingAccount.cs",
+              "ToolTip": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\CheckingAccount.cs",
+              "RelativeToolTip": "CheckingAccount.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T19:03:48.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BankBranch.cs",
+              "DocumentMoniker": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\BankBranch.cs",
+              "RelativeDocumentMoniker": "BankBranch.cs",
+              "ToolTip": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\BankBranch.cs",
+              "RelativeToolTip": "BankBranch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T19:05:06.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBankBranch.cs",
+              "DocumentMoniker": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\IBankBranch.cs",
+              "RelativeDocumentMoniker": "IBankBranch.cs",
+              "ToolTip": "C:\\Users\\User\\desktop\\C#\\AccountManagement\\IBankBranch.cs",
+              "RelativeToolTip": "IBankBranch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T19:06:31.358Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
